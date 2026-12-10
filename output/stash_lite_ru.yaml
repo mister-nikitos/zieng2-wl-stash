@@ -1,7 +1,7 @@
 proxies:
 - name: '🇷🇺 VK — #1'
   type: vless
-  server: 78.159.246.83
+  server: 78.159.240.11
   port: 445
   uuid: 37af0181-5598-4aad-a040-d926bcb65757
   network: grpc
@@ -20,7 +20,7 @@ proxies:
   network: grpc
   tls: true
   sni: passport.yandex.ru
-  client-fingerprint: safari
+  client-fingerprint: ios
   grpc-opts:
     grpc-service-name: grpc
   reality-opts:
@@ -33,7 +33,7 @@ proxies:
   network: grpc
   tls: true
   sni: passport.yandex.ru
-  client-fingerprint: safari
+  client-fingerprint: random
   grpc-opts:
     grpc-service-name: grpc
   reality-opts:
@@ -46,34 +46,22 @@ proxies:
   network: grpc
   tls: true
   sni: passport.yandex.ru
-  client-fingerprint: random
+  client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: grpc
   reality-opts:
     public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
 - name: '🇷🇺 VK — #5'
   type: vless
-  server: 78.159.240.11
-  port: 445
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-  network: grpc
+  server: 46.243.234.230
+  port: 2053
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  network: ws
   tls: true
-  sni: passport.yandex.ru
-  client-fingerprint: edge
-  grpc-opts:
-    grpc-service-name: grpc
-  reality-opts:
-    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
-- name: '🇷🇺 VK — #6'
-  type: vless
-  server: 78.159.240.11
-  port: 445
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-  network: grpc
-  tls: true
-  sni: passport.yandex.ru
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: grpc
-  reality-opts:
-    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
+  sni: burstwe.net
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /api/v2/events
+    headers:
+      Host: burstwe.net
