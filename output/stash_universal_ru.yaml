@@ -7,35 +7,10 @@ proxies:
   network: ws
   tls: true
   sni: smallyak.com
-  alpn:
-  - http/1.1
+  client-fingerprint: android
   ws-opts:
     path: /api/v2/events
-    headers:
-      Host: smallyak.com
 - name: '🇷🇺 VK — #2'
-  type: vless
-  server: 185.86.145.118
-  port: 2053
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  network: ws
-  tls: true
-  sni: smallyak.com
-  client-fingerprint: firefox
-  ws-opts:
-    path: /api/v2/events
-- name: '🇷🇺 VK — #3'
-  type: vless
-  server: 185.86.145.118
-  port: 2053
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  network: ws
-  tls: true
-  sni: smallyak.com
-  client-fingerprint: ios
-  ws-opts:
-    path: /api/v2/events
-- name: '🇷🇺 VK — #4'
   type: vless
   server: 185.86.145.118
   port: 2053
@@ -50,6 +25,32 @@ proxies:
     path: /api/v2/events
     headers:
       Host: smallyak.com
+- name: '🇷🇺 VK — #3'
+  type: vless
+  server: 185.86.145.118
+  port: 2053
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  network: ws
+  tls: true
+  sni: smallyak.com
+  client-fingerprint: ios
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /api/v2/events
+    headers:
+      Host: smallyak.com
+- name: '🇷🇺 VK — #4'
+  type: vless
+  server: 185.86.145.118
+  port: 2053
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  network: ws
+  tls: true
+  sni: smallyak.com
+  client-fingerprint: ios
+  ws-opts:
+    path: /api/v2/events
 - name: '🇷🇺 VK — #5'
   type: vless
   server: 185.86.145.118
@@ -58,7 +59,7 @@ proxies:
   network: ws
   tls: true
   sni: smallyak.com
-  client-fingerprint: android
+  client-fingerprint: chrome
   alpn:
   - http/1.1
   ws-opts:
@@ -80,3 +81,29 @@ proxies:
     path: /api/v2/events
     headers:
       Host: smallyak.com
+- name: '🇷🇺 VK — #7'
+  type: vless
+  server: 185.86.145.118
+  port: 2053
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  network: ws
+  tls: true
+  sni: smallyak.com
+  client-fingerprint: firefox
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /api/v2/events
+    headers:
+      Host: smallyak.com
+- name: '🇷🇺 VK — #8'
+  type: vless
+  server: 185.86.145.118
+  port: 2053
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  network: ws
+  tls: true
+  sni: smallyak.com
+  client-fingerprint: edge
+  ws-opts:
+    path: /api/v2/events
