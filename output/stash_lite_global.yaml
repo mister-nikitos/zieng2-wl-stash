@@ -47,7 +47,7 @@ proxies:
   reality-opts:
     public-key: ACX4SiuP3kQfZmK6VIirXhBhgafl3CEjLZGITY2MGVg
     short-id: 7a69656e6735
-- name: '🇪🇪 Estonia — #2'
+- name: '🇪🇪 Estonia — #1'
   type: vless
   server: 31.177.111.141
   port: 443
@@ -58,6 +58,19 @@ proxies:
   client-fingerprint: firefox
   alpn:
   - http/1.1
+  ws-opts:
+    path: /service/events/404a24ab3a2c/
+    headers:
+      Host: 31.177.111.141
+- name: '🇪🇪 Estonia — #2'
+  type: vless
+  server: 31.177.111.141
+  port: 443
+  uuid: f1cdc512-1061-4f94-86f7-cac1870f5b9b
+  network: ws
+  tls: true
+  sni: 31.177.111.141
+  client-fingerprint: safari
   ws-opts:
     path: /service/events/404a24ab3a2c/
     headers:
@@ -70,47 +83,6 @@ proxies:
   network: ws
   tls: true
   sni: 31.177.111.141
-  client-fingerprint: firefox
-  ws-opts:
-    path: /service/events/404a24ab3a2c/
-    headers:
-      Host: 31.177.111.141
-- name: '🇪🇪 Estonia — #4'
-  type: vless
-  server: 31.177.111.141
-  port: 443
-  uuid: f1cdc512-1061-4f94-86f7-cac1870f5b9b
-  network: ws
-  tls: true
-  sni: 31.177.111.141
-  client-fingerprint: safari
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /service/events/404a24ab3a2c/
-    headers:
-      Host: 31.177.111.141
-- name: '🇪🇪 Estonia — #5'
-  type: vless
-  server: 31.177.111.141
-  port: 443
-  uuid: f1cdc512-1061-4f94-86f7-cac1870f5b9b
-  network: ws
-  tls: true
-  sni: 31.177.111.141
-  client-fingerprint: android
-  ws-opts:
-    path: /service/events/404a24ab3a2c/
-    headers:
-      Host: 31.177.111.141
-- name: '🇪🇪 Estonia — #6'
-  type: vless
-  server: 31.177.111.141
-  port: 443
-  uuid: f1cdc512-1061-4f94-86f7-cac1870f5b9b
-  network: ws
-  tls: true
-  sni: 31.177.111.141
   client-fingerprint: edge
   alpn:
   - http/1.1
@@ -118,7 +90,7 @@ proxies:
     path: /service/events/404a24ab3a2c/
     headers:
       Host: 31.177.111.141
-- name: '🇪🇸 Spain — #7'
+- name: '🇪🇸 Spain — #4'
   type: vless
   server: 188.225.62.37
   port: 443
@@ -129,45 +101,27 @@ proxies:
   client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: xcterm.de
-- name: '🇪🇸 Spain — #8'
+- name: '🇪🇸 Spain — #5'
   type: vless
-  server: 188.225.62.37
+  server: 46.243.233.48
   port: 443
-  uuid: f1cdc512-1061-4f94-86f7-cac1870f5b9b
-  network: grpc
-  tls: true
-  sni: xcterm.com
-  client-fingerprint: firefox
-  alpn:
-  - h2
-  grpc-opts:
-    grpc-service-name: xcterm.de
-- name: '🇫🇮 Finland — #9'
-  type: vless
-  server: 79.174.92.10
-  port: 443
-  uuid: e328d380-cfa4-4396-bde8-bba370a64bfb
+  uuid: 180cd345-0b25-4fb4-9d51-a7b9f65a9b03
   tls: true
   flow: xtls-rprx-vision
-  sni: data-1.1984vpn.ru
+  sni: sq8.vingrod.com
   client-fingerprint: firefox
   reality-opts:
-    public-key: iS0HfYXNEjGXSYLLNBY_uc2ILSfOqqMpgKb_29jMxWI
-    short-id: 4640a2f00a8b7e02
-- name: '🇫🇮 Finland — #10'
+    public-key: 4Wb2F1Ac28Vk5rr_iwh9rH8PNgpQKBvObwK32OMPnEA
+- name: '🇫🇮 Finland — #6'
   type: vless
-  server: 78.159.250.209
+  server: 5.178.85.33
   port: 443
-  uuid: 7fe96d39-d98a-4bd1-9e40-8b37b721e09f
-  network: grpc
+  uuid: 17213fe7-767f-40ad-8012-71721994ecd3
   tls: true
-  sni: id.vk.com
-  client-fingerprint: edge
-  grpc-opts:
-    grpc-service-name: vless-grpc-reality
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-- name: '🇫🇷 France — #11'
+  flow: xtls-rprx-vision
+  sni: vk.mensnewspaper.ru
+  client-fingerprint: ios
+- name: '🇫🇷 France — #7'
   type: vless
   server: 82.202.177.155
   port: 443
@@ -181,211 +135,7 @@ proxies:
   reality-opts:
     public-key: w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0
     short-id: 316d0a3751f3122d
-- name: '🇫🇷 France — #12'
-  type: vless
-  server: 82.202.177.156
-  port: 443
-  uuid: fea44a61-4341-40ec-9695-7e8af54f94b9
-  network: grpc
-  tls: true
-  sni: api-02.cloudcdn.pw
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: google.storage.v2.Storage
-  reality-opts:
-    public-key: w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0
-    short-id: 316d0a3751f3122d
-- name: '🇫🇷 France — #13'
-  type: vless
-  server: 82.202.180.131
-  port: 443
-  uuid: fea44a61-4341-40ec-9695-7e8af54f94b9
-  network: grpc
-  tls: true
-  sni: api-08.maxcdn.cx
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: google.storage.v2.Storage
-  reality-opts:
-    public-key: 1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw
-    short-id: 70c20a2f5a7d542e
-- name: '🇫🇷 France — #14'
-  type: vless
-  server: 82.202.180.131
-  port: 443
-  uuid: fea44a61-4341-40ec-9695-7e8af54f94b9
-  network: grpc
-  tls: true
-  sni: api-08.maxcdn.cx
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: google.storage.v2.Storage
-  reality-opts:
-    public-key: 1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw
-    short-id: 70c20a2f5a7d542e
-- name: '🇬🇧 United Kingdom — #15'
-  type: vless
-  server: 82.202.183.10
-  port: 443
-  uuid: e680b3db-0157-46b3-a85e-de7a8c58f781
-  network: ws
-  tls: true
-  sni: cdn.werfad.online
-  ws-opts:
-    path: /ws/ek7Qp2mZ
-- name: '🇬🇧 United Kingdom — #16'
-  type: vless
-  server: 82.202.176.140
-  port: 443
-  uuid: d2acd8c0-0b3b-4bf3-b1d5-91b1fa40daa0
-  tls: true
-  flow: xtls-rprx-vision
-  sni: api-01.cloudcdn.pw
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI
-- name: '🇬🇧 United Kingdom — #17'
-  type: vless
-  server: 82.202.176.140
-  port: 443
-  uuid: d2acd8c0-0b3b-4bf3-b1d5-91b1fa40daa0
-  tls: true
-  flow: xtls-rprx-vision
-  sni: api-01.cloudcdn.pw
-  client-fingerprint: edge
-  reality-opts:
-    public-key: miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI
-- name: '🇬🇧 United Kingdom — #18'
-  type: vless
-  server: 82.202.176.140
-  port: 443
-  uuid: d2acd8c0-0b3b-4bf3-b1d5-91b1fa40daa0
-  tls: true
-  flow: xtls-rprx-vision
-  sni: api-01.cloudcdn.pw
-  client-fingerprint: ios
-  reality-opts:
-    public-key: miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI
-- name: '🇬🇧 United Kingdom — #19'
-  type: vless
-  server: 82.202.176.140
-  port: 443
-  uuid: d2acd8c0-0b3b-4bf3-b1d5-91b1fa40daa0
-  tls: true
-  flow: xtls-rprx-vision
-  sni: api-01.cloudcdn.pw
-  client-fingerprint: safari
-  reality-opts:
-    public-key: miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI
-- name: '🇬🇧 United Kingdom — #20'
-  type: vless
-  server: 82.202.183.10
-  port: 443
-  uuid: e680b3db-0157-46b3-a85e-de7a8c58f781
-  network: ws
-  tls: true
-  sni: cdn.werfad.online
-  client-fingerprint: firefox
-  alpn:
-  - '["http/1.1"]'
-  ws-opts:
-    path: /ws/ek7Qp2mZ
-- name: '🇬🇧 United Kingdom — #21'
-  type: vless
-  server: 82.202.183.10
-  port: 443
-  uuid: e680b3db-0157-46b3-a85e-de7a8c58f781
-  network: ws
-  tls: true
-  sni: cdn.werfad.online
-  client-fingerprint: firefox
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /ws/ek7Qp2mZ
-    headers:
-      Host: cdn.werfad.online
-- name: '🇬🇧 United Kingdom — #22'
-  type: vless
-  server: 82.202.183.10
-  port: 443
-  uuid: e680b3db-0157-46b3-a85e-de7a8c58f781
-  network: ws
-  tls: true
-  sni: cdn.werfad.online
-  client-fingerprint: firefox
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /ws/ek7Qp2mZ
-- name: '🇬🇧 United Kingdom — #23'
-  type: vless
-  server: 82.202.183.10
-  port: 443
-  uuid: e680b3db-0157-46b3-a85e-de7a8c58f781
-  network: ws
-  tls: true
-  sni: cdn.werfad.online
-  client-fingerprint: qq
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /ws/ek7Qp2mZ
-- name: '🇬🇧 United Kingdom — #24'
-  type: vless
-  server: 82.202.183.10
-  port: 443
-  uuid: e680b3db-0157-46b3-a85e-de7a8c58f781
-  network: ws
-  tls: true
-  sni: cdn.werfad.online
-  client-fingerprint: firefox
-  ws-opts:
-    path: /ws/ek7Qp2mZ
-    headers:
-      Host: cdn.werfad.online
-- name: '🇬🇧 United Kingdom — #25'
-  type: vless
-  server: 82.202.183.10
-  port: 443
-  uuid: e680b3db-0157-46b3-a85e-de7a8c58f781
-  network: ws
-  tls: true
-  sni: cdn.werfad.online
-  client-fingerprint: android
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /ws/ek7Qp2mZ
-    headers:
-      Host: cdn.werfad.online
-- name: '🇬🇧 United Kingdom — #26'
-  type: vless
-  server: 82.202.183.10
-  port: 443
-  uuid: e680b3db-0157-46b3-a85e-de7a8c58f781
-  network: ws
-  tls: true
-  sni: cdn.werfad.online
-  client-fingerprint: ios
-  ws-opts:
-    path: /ws/ek7Qp2mZ
-    headers:
-      Host: cdn.werfad.online
-- name: '🇬🇧 United Kingdom — #27'
-  type: vless
-  server: 82.202.183.10
-  port: 443
-  uuid: e680b3db-0157-46b3-a85e-de7a8c58f781
-  network: ws
-  tls: true
-  sni: cdn.werfad.online
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /ws/ek7Qp2mZ
-- name: '🇳🇱 The Netherlands — #28'
+- name: '🇳🇱 The Netherlands — #8'
   type: vless
   server: 51.158.206.34
   port: 23576
@@ -397,7 +147,7 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: '🇳🇱 The Netherlands — #29'
+- name: '🇳🇱 The Netherlands — #9'
   type: vless
   server: 51.158.206.26
   port: 23576
@@ -409,7 +159,7 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: '🇳🇱 The Netherlands — #30'
+- name: '🇳🇱 The Netherlands — #10'
   type: vless
   server: 51.158.206.26
   port: 23576
@@ -420,7 +170,7 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: '🇳🇱 The Netherlands — #31'
+- name: '🇳🇱 The Netherlands — #11'
   type: vless
   server: 51.158.206.26
   port: 23576
@@ -432,7 +182,7 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: '🇳🇱 The Netherlands — #32'
+- name: '🇳🇱 The Netherlands — #12'
   type: vless
   server: 51.158.206.34
   port: 23576
@@ -444,7 +194,7 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: '🇳🇱 The Netherlands — #33'
+- name: '🇳🇱 The Netherlands — #13'
   type: vless
   server: 51.158.206.34
   port: 23576
@@ -455,114 +205,7 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: '🇳🇱 The Netherlands — #34'
-  type: vless
-  server: 5.178.85.33
-  port: 443
-  uuid: 17213fe7-767f-40ad-8012-71721994ecd3
-  tls: true
-  flow: xtls-rprx-vision
-  sni: vk.mensnewspaper.ru
-  client-fingerprint: ios
-- name: '🇳🇱 The Netherlands — #35'
-  type: vless
-  server: 185.86.145.82
-  port: 4252
-  uuid: c12dd639-319f-429c-a1aa-b096bb234e06
-  tls: true
-  flow: xtls-rprx-vision
-  sni: s3.yandexcloud.net
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: i3F_hP7yc9VpcUC2Vn1oAqLyW3hZayGdTybl-VnWdz0
-    short-id: 02827ef87f4a23c0
-- name: '🇵🇱 Poland — #36'
-  type: vless
-  server: 95.129.236.77
-  port: 443
-  uuid: 61c48d35-1afe-44fd-a837-4a70e496f18c
-  network: ws
-  tls: true
-  sni: sprout.sport.sowt2.app
-  client-fingerprint: edge
-  alpn:
-  - '["http/1.1"]'
-  ws-opts:
-    path: /gateway/v1/ws/d278a5202ad59252716893c94c3f5a37
-    headers:
-      Host: sprout.sport.sowt2.app
-- name: '🇵🇱 Poland — #37'
-  type: vless
-  server: 95.129.236.77
-  port: 443
-  uuid: 61c48d35-1afe-44fd-a837-4a70e496f18c
-  network: ws
-  tls: true
-  sni: sprout.sport.sowt2.app
-  client-fingerprint: ios
-  alpn:
-  - '["http/1.1"]'
-  ws-opts:
-    path: /gateway/v1/ws/d278a5202ad59252716893c94c3f5a37
-    headers:
-      Host: sprout.sport.sowt2.app
-- name: '🇵🇱 Poland — #38'
-  type: vless
-  server: 95.129.236.77
-  port: 443
-  uuid: 61c48d35-1afe-44fd-a837-4a70e496f18c
-  network: ws
-  tls: true
-  sni: sprout.sport.sowt2.app
-  client-fingerprint: android
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /gateway/v1/ws/d278a5202ad59252716893c94c3f5a37
-    headers:
-      Host: sprout.sport.sowt2.app
-- name: '🇵🇱 Poland — #39'
-  type: vless
-  server: 95.129.236.77
-  port: 443
-  uuid: 61c48d35-1afe-44fd-a837-4a70e496f18c
-  network: ws
-  tls: true
-  sni: sprout.sport.sowt2.app
-  client-fingerprint: edge
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /gateway/v1/ws/d278a5202ad59252716893c94c3f5a37
-    headers:
-      Host: sprout.sport.sowt2.app
-- name: '🇵🇱 Poland — #40'
-  type: vless
-  server: 95.129.236.77
-  port: 443
-  uuid: 61c48d35-1afe-44fd-a837-4a70e496f18c
-  network: ws
-  tls: true
-  sni: sprout.sport.sowt2.app
-  client-fingerprint: ios
-  ws-opts:
-    path: /gateway/v1/ws/d278a5202ad59252716893c94c3f5a37
-    headers:
-      Host: sprout.sport.sowt2.app
-- name: '🇵🇱 Poland — #41'
-  type: vless
-  server: 95.129.236.77
-  port: 443
-  uuid: 61c48d35-1afe-44fd-a837-4a70e496f18c
-  network: ws
-  tls: true
-  sni: sprout.sport.sowt2.app
-  client-fingerprint: edge
-  ws-opts:
-    path: /gateway/v1/ws/d278a5202ad59252716893c94c3f5a37
-    headers:
-      Host: sprout.sport.sowt2.app
-- name: '🇺🇸 United States — #42'
+- name: '🇺🇸 United States — #14'
   type: vless
   server: 47.253.226.114
   port: 443
@@ -573,7 +216,7 @@ proxies:
   client-fingerprint: chrome
   reality-opts:
     public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
-- name: '🇺🇸 United States — #43'
+- name: '🇺🇸 United States — #15'
   type: vless
   server: 47.253.226.114
   port: 443
@@ -583,7 +226,7 @@ proxies:
   sni: www.cloudflare.com
   reality-opts:
     public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
-- name: '🇺🇸 United States — #44'
+- name: '🇺🇸 United States — #16'
   type: vless
   server: 47.253.226.114
   port: 443
@@ -594,7 +237,7 @@ proxies:
   client-fingerprint: firefox
   reality-opts:
     public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
-- name: '🇺🇸 United States — #45'
+- name: '🇺🇸 United States — #17'
   type: vless
   server: 47.253.226.114
   port: 443
@@ -605,7 +248,7 @@ proxies:
   client-fingerprint: ios
   reality-opts:
     public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
-- name: '🇺🇸 United States — #46'
+- name: '🇺🇸 United States — #18'
   type: vless
   server: 15.204.97.219
   port: 23576
@@ -617,7 +260,7 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: '🇺🇸 United States — #47'
+- name: '🇺🇸 United States — #19'
   type: vless
   server: 47.251.108.158
   port: 443
@@ -629,7 +272,7 @@ proxies:
   reality-opts:
     public-key: SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs
     short-id: 896f52ba2cfca903
-- name: '🇺🇸 United States — #48'
+- name: '🇺🇸 United States — #20'
   type: vless
   server: 47.251.108.158
   port: 443
@@ -641,7 +284,7 @@ proxies:
   reality-opts:
     public-key: SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs
     short-id: 896f52ba2cfca903
-- name: '🇺🇸 United States — #49'
+- name: '🇺🇸 United States — #21'
   type: vless
   server: 47.251.108.158
   port: 443
@@ -653,7 +296,7 @@ proxies:
   reality-opts:
     public-key: SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs
     short-id: 896f52ba2cfca903
-- name: '🇺🇸 United States — #50'
+- name: '🇺🇸 United States — #22'
   type: vless
   server: 47.251.108.158
   port: 443
@@ -665,7 +308,7 @@ proxies:
   reality-opts:
     public-key: SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs
     short-id: 896f52ba2cfca903
-- name: '🇺🇸 United States — #51'
+- name: '🇺🇸 United States — #23'
   type: vless
   server: 15.204.97.219
   port: 23576
